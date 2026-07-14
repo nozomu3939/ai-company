@@ -4,9 +4,9 @@
 
 ## Workspace
 
-- Name: taiyo-ai-company
-- Owner: 木村 太陽
-- Company slug: kimura-taiyo
+- Name: shimizu-nozomu-ai-company
+- Owner: 清水望
+- Company slug: shimizu-nozomu
 - 設計正本: `00-setup/ai-employee-template-v2.md`
 
 ## Read First
@@ -15,7 +15,7 @@
 2. `USER.md` — オーナープロフィール
 3. `00-rules/` — 文体・QA・外部操作ポリシー
 4. `02-company_knowledge/service.md` — 事業・サービス正本
-5. `02-company_knowledge/kimura-taiyo/_INDEX.md` — 詳細ナレッジ索引
+5. `02-company_knowledge/shimizu-nozomu/_INDEX.md` — 詳細ナレッジ索引
 6. `02-company_knowledge/openclaw-seminar/operating-playbook.md` — AI会社の運用正本（日次・週次・自動化判断）
 7. `03-AI_departments/` — AI部署とスキル
 

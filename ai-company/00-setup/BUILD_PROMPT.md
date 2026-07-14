@@ -21,10 +21,10 @@ AI社員ワークスペースの構築手順。v2テンプレ準拠。
 ## 3. 入力ブロック
 
 ```text
-SOURCE_PATH: /Users/kimurataiyou/taiyo-gyomu/ai-company/05-raw-data
-DESTINATION_ROOT: /Users/kimurataiyou/taiyo-gyomu/ai-company
-WORKSPACE_NAME: taiyo-ai-company
-PRIMARY_COMPANY_PLACEHOLDER: kimura-taiyo
+SOURCE_PATH: /Users/shimizunozomu/ai-company/ai-company/05-raw-data
+DESTINATION_ROOT: /Users/shimizunozomu/ai-company/ai-company
+WORKSPACE_NAME: shimizu-nozomu-ai-company
+PRIMARY_COMPANY_PLACEHOLDER: shimizu-nozomu
 SECONDARY_COMPANY_PLACEHOLDER:
 MIGRATION_MODE: COPY_ONLY
 LANGUAGE: ja

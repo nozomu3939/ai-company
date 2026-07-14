@@ -1,9 +1,9 @@
 # ai-company + Skills スリムバンドル
 
-`taiyo-gyomu` から **AI 会社ワークスペース本体** と **セットアップ Skill** だけを切り出した軽量パッケージです。Brain 生データ・動画・文字起こしアーカイブは含みません。
+`ai-company` から **AI 会社ワークスペース本体** と **セットアップ Skill** だけを切り出した軽量パッケージです。Brain 生データ・動画・文字起こしアーカイブは含みません。
 
 **作成日**: 2026-07-14  
-**元リポジトリ**: `taiyo-gyomu`  
+**元リポジトリ**: `ai-company`  
 **フル版との違い**: `exports/ai-company-google-drive-bundle/` は参照データ（Brain 記事・動画・YouTube 文字起こし）込みの約 240MB 版です。本バンドルは **テキスト＋Skill のみ（約 1MB）** です。
 
 ---
@@ -13,7 +13,7 @@
 | フォルダ | 内容 |
 |---------|------|
 | `ai-company/` | OpenClaw 型 AI 会社ワークスペース本体（ルール・部署・セットアッププロンプト・既存ナレッジ） |
-| `skills/ai-company-setup/` | 対話式セットアップ Skill（Interview / Deep Research / テンプレ展開） |
+| `.agents/skills/ai-company-setup/` | 対話式セットアップ Skill（Interview / Deep Research / テンプレ展開） |
 
 ---
 
@@ -44,11 +44,11 @@ ai-company-only-bundle/
 ### 1. 別 PC / バックアップ先へ配置
 
 ```bash
-# 例: 新しいマシンで taiyo-gyomu 相当の場所に展開
-mkdir -p ~/taiyo-gyomu
-cp -R ai-company-only-bundle/ai-company ~/taiyo-gyomu/
-mkdir -p ~/taiyo-gyomu/.agents/skills
-cp -R ai-company-only-bundle/skills/ai-company-setup ~/taiyo-gyomu/.agents/skills/
+# 例: 新しいマシンで ai-company 相当の場所に展開
+mkdir -p ~/ai-company
+cp -R ai-company-only-bundle/ai-company ~/ai-company/
+mkdir -p ~/ai-company/.agents/skills
+cp -R ai-company-only-bundle/.agents/skills/ai-company-setup ~/ai-company/.agents/skills/
 ```
 
 Cursor / Claude Code では `~/.agents/skills/` またはプロジェクト内 `.agents/skills/` のどちらかに置けば `@ai-company-setup` が使えます。
@@ -71,7 +71,7 @@ Cursor / Claude Code では `~/.agents/skills/` またはプロジェクト内 `
 
 | 除外対象 | 理由 | 取得方法 |
 |---------|------|---------|
-| `05-raw-data/` 本体（agicamp12 Zip、Brain 動画等） | サイズ大（約 241MB）・gitignore 対象 | `skills/ai-company-setup/scripts/stage-raw-data.sh` で再ステージ |
+| `05-raw-data/` 本体（agicamp12 Zip、Brain 動画等） | サイズ大（約 241MB）・gitignore 対象 | `.agents/skills/ai-company-setup/scripts/stage-raw-data.sh` で再ステージ |
 | `.codex/brain-ichiaisyain/` | 有料 Brain コンテンツ・個人利用 | 購入者ページから手動取得 |
 | `reference/youtube-transcripts/` | セミナー全文文字起こし（大容量） | `youtube-transcript-fetch` スキルで再取得（フル版バンドル参照） |
 | Brain 動画（webm/mkv/mp4） | サイズ大・配布対象外 | YouTube / Brain から個別 DL |

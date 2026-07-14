@@ -4,7 +4,7 @@
 > 補足: `sKBf0LxcMHg`（朝6時60件自動生成事例）
 > 正本の運用全体: `02-company_knowledge/openclaw-seminar/operating-playbook.md`
 
-content-brain が X投稿案を作るときの戦術ナレッジ。OpenClaw 固有の話ではなく、**木村太陽アカウント向けに適用**する。
+content-brain が X投稿案を作るときの戦術ナレッジ。OpenClaw 固有の話ではなく、**清水望アカウント向けに適用**する。
 
 ---
 

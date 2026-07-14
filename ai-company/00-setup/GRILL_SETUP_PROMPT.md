@@ -14,8 +14,8 @@ B) **PC Deep Research Mode** — このPCの許可フォルダを自動調査し
 
 ## 私の前提
 
-- オーナー: 木村 太陽
-- リポジトリ: /Users/kimurataiyou/taiyo-gyomu
+- オーナー: 清水望
+- リポジトリ: /Users/shimizunozomu/ai-company
 - 既存ワークスペース候補: ai-company/（あれば使う）
 
 ## ゴール

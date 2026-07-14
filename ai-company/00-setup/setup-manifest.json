@@ -1,18 +1,18 @@
 {
-  "workspaceName": "taiyo-ai-company",
-  "destinationRoot": "/Users/kimurataiyou/taiyo-gyomu/ai-company",
-  "companySlug": "kimura-taiyo",
+  "workspaceName": "shimizu-nozomu-ai-company",
+  "destinationRoot": "/Users/shimizunozomu/ai-company/ai-company",
+  "companySlug": "shimizu-nozomu",
   "businessSlug": "consulting",
   "migrationMode": "COPY_ONLY",
   "language": "ja",
   "sourcePaths": [
-    "/Users/kimurataiyou/taiyo-gyomu/.codex/brain-ichiaisyain",
-    "/Users/kimurataiyou/taiyo-gyomu/invoices",
-    "/Users/kimurataiyou/Downloads/AGICAMP12"
+    "/Users/shimizunozomu/ai-company/.codex/brain-ichiaisyain",
+    "/Users/shimizunozomu/ai-company/invoices",
+    "/Users/shimizunozomu/Downloads/AGICAMP12"
   ],
   "stagedPaths": {
-    "agicamp12": "/Users/kimurataiyou/taiyo-gyomu/ai-company/05-raw-data/agicamp12",
-    "brain-ichiaisyain": "/Users/kimurataiyou/taiyo-gyomu/ai-company/05-raw-data/brain-ichiaisyain"
+    "agicamp12": "/Users/shimizunozomu/ai-company/ai-company/05-raw-data/agicamp12",
+    "brain-ichiaisyain": "/Users/shimizunozomu/ai-company/ai-company/05-raw-data/brain-ichiaisyain"
   },
-  "inventoryReport": "/Users/kimurataiyou/taiyo-gyomu/.codex/agicamp12/INVENTORY.md"
+  "inventoryReport": "/Users/shimizunozomu/ai-company/.codex/agicamp12/INVENTORY.md"
 }

@@ -1,7 +1,7 @@
 # AI会社 運用プレイブック
 
 > 出典: いち OpenClaw 5日間セミナー（`sKBf0LxcMHg`, `LNSj32yU-Aw`, `78BrwdpqoIQ`, `mCODugvZqPA`, `mK_bFEnliwQ`）
-> 前提: OpenClawを必須としない。木村太陽の **ai-company** ワークスペースで再現する。
+> 前提: OpenClawを必須としない。清水望の **ai-company** ワークスペースで再現する。
 
 ## この文書の目的
 
@@ -16,7 +16,7 @@
 |---|---|---|
 | **自立性** | 頼まなくても動く。定期実行・分析・提案まで自律 | `HEARTBEAT.md` + content-brain の SKILL 起動。将来は n8n/cron で朝の投稿案生成 |
 | **永続メモリー** | 会話が消えない。ローカルMarkdownに蓄積 | `MEMORY.md`, `02-company_knowledge/`, `knowledge/`, `output/archive/`。Obsidianで閲覧 |
-| **ローカル実行** | API従量課金を抑え、自分のファイルを直接参照 | `taiyo-gyomu` リポジトリ内のローカルファイル。Cursor / Claude Code（任意） |
+| **ローカル実行** | API従量課金を抑え、自分のファイルを直接参照 | `ai-company` リポジトリ内のローカルファイル。Cursor / Claude Code（任意） |
 
 ChatGPT/Geminiとの差: 受動的Q&Aではなく、**決まった時間に決まった仕事を回す**設計が本質（出典: `LNSj32yU-Aw`, `78BrwdpqoIQ`）。
 
@@ -43,7 +43,7 @@ ChatGPT/Geminiとの差: 受動的Q&Aではなく、**決まった時間に決�
 ai-company では次に相当する:
 
 ```
-02-company_knowledge/kimura-taiyo/   … 本人・事業の正本
+02-company_knowledge/shimizu-nozomu/   … 本人・事業の正本
 03-AI_departments/*/knowledge/      … 部署別の実務ナレッジ
 05-raw-data/                        … 未加工の一次情報
 ```

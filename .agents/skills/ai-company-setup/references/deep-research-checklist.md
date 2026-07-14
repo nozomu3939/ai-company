@@ -32,7 +32,7 @@ PC Deep Research Mode 用。メタデータのみ。ファイル内容・秘密�
 ### 例
 
 ```
-detected: /Users/kimurataiyou/taiyo-gyomu/ai-company (MEMORY.md, USER.md あり)
+detected: /Users/shimizunozomu/ai-company/ai-company (MEMORY.md, USER.md あり)
 detected: .codex/brain-ichiaisyain (article/, scripts/)
 not found: ~/Downloads/AGICAMP12
 needs confirmation: destinationRoot → 既存 ai-company を使う？

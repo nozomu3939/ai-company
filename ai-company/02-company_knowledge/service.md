@@ -1,6 +1,6 @@
 # service.md
 
-木村太陽の事業・サービス正本（要人間確認・更新）。
+清水望の事業・サービス正本（要人間確認・更新）。
 
 ## 事業概要
 
@@ -23,8 +23,8 @@
 
 ## 詳細ナレッジ
 
-- `kimura-taiyo/_INDEX.md` — 索引
-- `kimura-taiyo/01-Business content/consulting/overview.md` — コンサル詳細
+- `shimizu-nozomu/_INDEX.md` — 索引
+- `shimizu-nozomu/01-Business content/consulting/overview.md` — コンサル詳細
 
 ## 更新ルール
 

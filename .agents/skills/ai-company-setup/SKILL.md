@@ -55,7 +55,7 @@ grill-me 方式の対話セットアップ + 一括スクリプト実行。1タ�
 
 ```bash
 .agents/skills/ai-company-setup/scripts/deep-research.sh \
-  --repo-root /Users/kimurataiyou/taiyo-gyomu \
+  --repo-root /Users/shimizunozomu/ai-company \
   --output /tmp/ai-company-deep-research.json
 ```
 
@@ -76,9 +76,9 @@ Interview または Deep Research 完了後、`setup-config.json` を書く:
 
 `setup-config.json` から読み取る:
 
-- `workspaceName` (e.g. `taiyo-ai-company`)
+- `workspaceName` (e.g. `shimizu-nozomu-ai-company`)
 - `destinationRoot` (absolute path)
-- `companySlug` (e.g. `kimura-taiyo`)
+- `companySlug` (e.g. `shimizu-nozomu`)
 - optional `sourcePaths[]` for raw materials
 
 ### Step 2 — Init / Bootstrap
@@ -113,7 +113,7 @@ From repo root:
 ```bash
 # PC Deep Research（Step 0）
 .agents/skills/ai-company-setup/scripts/deep-research.sh \
-  --repo-root /Users/kimurataiyou/taiyo-gyomu \
+  --repo-root /Users/shimizunozomu/ai-company \
   --output /tmp/ai-company-deep-research.json
 
 # Init（Step 2）
@@ -123,7 +123,7 @@ From repo root:
 # Stage raw data（Step 3）
 .agents/skills/ai-company-setup/scripts/stage-raw-data.sh \
   --dest ~/ai-company/05-raw-data \
-  --paths /Users/kimurataiyou/taiyo-gyomu/.codex/brain-ichiaisyain
+  --paths /Users/shimizunozomu/ai-company/.codex/brain-ichiaisyain
 
 # AGI CAMP 12特典（固定サブディレクトリ agicamp12/ へステージ）
 .agents/skills/ai-company-setup/scripts/stage-raw-data.sh \

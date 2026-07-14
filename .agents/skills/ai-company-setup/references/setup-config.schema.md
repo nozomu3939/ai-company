@@ -4,12 +4,12 @@
 
 ```json
 {
-  "workspaceName": "taiyo-ai-company",
-  "destinationRoot": "/Users/kimurataiyou/ai-company",
-  "companySlug": "kimura-taiyo",
+  "workspaceName": "shimizu-nozomu-ai-company",
+  "destinationRoot": "/Users/shimizunozomu/ai-company",
+  "companySlug": "shimizu-nozomu",
   "businessSlug": "consulting",
-  "ownerName": "木村 太陽",
-  "ownerEmail": "4869nanataitai@gmail.com",
+  "ownerName": "清水望",
+  "ownerEmail": "未設定",
   "migrationMode": "COPY_ONLY",
   "language": "ja",
   "sourcePaths": []

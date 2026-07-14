@@ -1,9 +1,9 @@
-# taiyo-ai-company
+# shimizu-nozomu-ai-company
 
 OpenClaw-style AI company workspace（v2テンプレ準拠）。
 
-- Owner: 木村 太陽
-- Company slug: kimura-taiyo
+- Owner: 清水望
+- Company slug: shimizu-nozomu
 - 設計正本: `00-setup/ai-employee-template-v2.md`
 
 ## 次にやること

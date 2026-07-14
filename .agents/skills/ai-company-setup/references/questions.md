@@ -6,10 +6,10 @@
 
 | # | 質問 | マップ先 |
 |---|------|----------|
-| F1 | AIカンパニーの置き場（絶対パス）は？ 例: `~/taiyo-gyomu/ai-company` | `destinationRoot` |
-| F2 | ワークスペース名（表示用）は？ 例: `taiyo-ai-company` | `workspaceName` |
+| F1 | AIカンパニーの置き場（絶対パス）は？ 例: `~/ai-company/ai-company` | `destinationRoot` |
+| F2 | ワークスペース名（表示用）は？ 例: `shimizu-nozomu-ai-company` | `workspaceName` |
 | F3 | オーナー名とメールは？ | `ownerName`, `ownerEmail` |
-| F4 | 会社スラッグ（`02-company_knowledge/` 下）と事業スラッグは？ 例: `kimura-taiyo` / `consulting` | `companySlug`, `businessSlug` |
+| F4 | 会社スラッグ（`02-company_knowledge/` 下）と事業スラッグは？ 例: `shimizu-nozomu` / `consulting` | `companySlug`, `businessSlug` |
 | F5 | 原材料フォルダはある？ パスを列挙（なければ空） | `sourcePaths[]` |
 
 Fast path 完了後、デフォルトで `migrationMode: COPY_ONLY`, `language: ja` を設定。
